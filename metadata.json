@@ -1,0 +1,6 @@
+{
+  "name": "8Q Mental Health Risk Assessment",
+  "description": "ระบบแบบประเมินความเสี่ยงต่อการฆ่าตัวตาย (8Q) สำหรับนักศึกษา พร้อมระบบสมัครสมาชิก การคำนวณคะแนนอัตโนมัติ แดชบอร์ดสถิติ และเชื่อมต่อข้อมูล Google Sheets",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
